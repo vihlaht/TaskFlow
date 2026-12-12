@@ -1,0 +1,6 @@
+config/local.php
+uploads/**
+!uploads/**/
+!uploads/**/.htaccess
+*.zip
+*backup*.sql
